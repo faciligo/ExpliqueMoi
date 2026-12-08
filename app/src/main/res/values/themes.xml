@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Thème clair seulement : les couleurs (violet, texte foncé) sont pensées pour un fond clair et
+         il n'existe pas de palette sombre. En mode sombre du téléphone, le violet et le texte foncé
+         devenaient illisibles sur fond noir (vu sur « Réviser mes mots », v0.19). -->
+    <style name="Theme.ExpliqueMoi" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/violet</item>
+        <item name="colorOnPrimary">@color/blanc</item>
+        <item name="colorSecondary">@color/vert</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Activité invisible qui héberge la feuille d'explication au-dessus de JW Library -->
+    <style name="Theme.ExpliqueMoi.Transparent" parent="Theme.ExpliqueMoi">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+
+    <style name="TexteEnfant">
+        <item name="android:textSize">22sp</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+        <item name="android:textColor">@color/texte</item>
+    </style>
+
+    <style name="TitreEnfant">
+        <item name="android:textSize">30sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/violet</item>
+    </style>
+</resources>

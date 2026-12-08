@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Silhouette d'une seule teinte, utilisée par les icônes thématiques d'Android 13+ :
+  le système la recolore selon le fond d'écran. Même géométrie, sans détail de couleur.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108"
+    android:tint="#000000">
+
+    <path android:fillColor="#FF000000" android:pathData="M72,18 m-1.6,0 h3.2 v6 h-3.2 z" />
+    <path android:fillColor="#FF000000" android:pathData="M84.5,22.8 l2.3,2.3 -4.3,4.3 -2.3,-2.3 z" />
+    <path android:fillColor="#FF000000" android:pathData="M59.5,22.8 l-2.3,2.3 4.3,4.3 2.3,-2.3 z" />
+    <path android:fillColor="#FF000000" android:pathData="M88,32.4 h6 v3.2 h-6 z" />
+    <path android:fillColor="#FF000000" android:pathData="M72,26 a9.5,9.5 0 0,1 5.6,17.2 v2.1 a1.8,1.8 0 0,1 -1.8,1.8 h-7.6 a1.8,1.8 0 0,1 -1.8,-1.8 v-2.1 A9.5,9.5 0 0,1 72,26 z" />
+    <path android:fillColor="#FF000000" android:pathData="M66.6,48.4 h10.8 a1.6,1.6 0 0,1 0,3.2 h-10.8 a1.6,1.6 0 0,1 0,-3.2 z" />
+    <path android:fillColor="#FF000000" android:pathData="M22,57 C33,53 45,51 54,52.5 C63,51 75,53 86,57 L86,81 C75,77 63,75 54,76.5 C45,75 33,77 22,81 z" />
+</vector>

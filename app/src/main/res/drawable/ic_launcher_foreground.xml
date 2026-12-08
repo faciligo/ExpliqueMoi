@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Illustration fournie (carré arrondi complet, angles transparents), replacée dans la
+  zone visible de l'icône adaptative. Retrait uniforme de 12 dp : ramène tout le motif
+  (rayons de l'ampoule compris) dans la fenêtre visible du lanceur.
+  Retraits séparés plutôt que android:inset, disponible seulement à partir d'Android 10.
+-->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_launcher_art"
+    android:insetBottom="12dp"
+    android:insetLeft="12dp"
+    android:insetRight="12dp"
+    android:insetTop="12dp" />

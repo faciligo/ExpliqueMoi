@@ -1,0 +1,15 @@
+# Image de compilation : JDK + Android SDK 35 déjà installés, on ajoute seulement Gradle.
+FROM ghcr.io/cirruslabs/android-sdk:35
+
+ARG GRADLE_VERSION=8.9
+RUN apt-get update \
+ && apt-get install -y --no-install-recommends curl unzip \
+ && rm -rf /var/lib/apt/lists/* \
+ && curl -fsSL "https://services.gradle.org/distributions/gradle-${GRADLE_VERSION}-bin.zip" -o /tmp/gradle.zip \
+ && unzip -q /tmp/gradle.zip -d /opt \
+ && rm /tmp/gradle.zip \
+ && ln -s "/opt/gradle-${GRADLE_VERSION}/bin/gradle" /usr/local/bin/gradle
+
+ENV GRADLE_USER_HOME=/gradle-cache
+WORKDIR /project
+CMD ["gradle", "--no-daemon", "assembleDebug"]

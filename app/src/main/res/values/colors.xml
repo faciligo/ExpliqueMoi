@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Violet repris de l'identité JW Library, à la place du bleu d'origine. -->
+    <color name="violet">#6B2FB3</color>
+    <color name="violet_fonce">#4A1F7F</color>
+    <color name="violet_clair">#8B4AD8</color>
+    <color name="vert">#3C8D5A</color>
+    <color name="blanc">#FFFFFF</color>
+    <color name="texte">#1E1E1E</color>
+    <!-- Messages de l'appli (étapes, attente) : à distinguer d'une explication -->
+    <color name="texte_systeme">#6B6B6B</color>
+    <color name="fond_carte">#FFFDF7</color>
+    <!-- Bonne et mauvaise réponse dans « Réviser mes mots » -->
+    <color name="juste">#2E9E6B</color>
+    <!-- Fond des mots difficiles du texte du jour -->
+    <color name="mot_difficile">#EADCF7</color>
+    <color name="faux">#D9544F</color>
+</resources>

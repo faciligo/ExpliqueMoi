@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Explique-moi</string>
+    <string name="menu_selection">Explique-moi</string>
+
+    <!-- Feuille d'explication (enfant) -->
+    <string name="je_cherche">Je cherche…</string>
+    <string name="bouton_lire">Lire</string>
+    <string name="bouton_source">Voir sur jw.org</string>
+    <string name="bouton_chercher_jworg">Chercher sur jw.org</string>
+    <string name="bouton_fermer">Fermer</string>
+    <string name="bouton_reessayer">Réessayer</string>
+    <string name="source_jworg">Source : jw.org</string>
+
+    <!-- Messages enfant -->
+    <string name="demande_temoin">Demande à un Témoin de t\'expliquer ce mot.</string>
+    <string name="demande_temoin_avec_texte">Demande à un Témoin de t\'expliquer avec le texte de jw.org.</string>
+    <string name="erreur_pas_internet">Il n\'y a pas d\'internet. Réessaie plus tard.</string>
+    <string name="erreur_trop_de_demandes">Tu as posé beaucoup de questions. Réessaie un peu plus tard.</string>
+    <string name="erreur_generique">Ça n\'a pas marché. Réessaie, ou demande à un Témoin.</string>
+    <string name="erreur_mot_vide">Choisis un mot, puis appuie sur « Explique-moi ».</string>
+    <string name="erreur_cle_manquante">L\'appli n\'est pas encore prête. Demande à un adulte d\'entrer la clé dans les réglages.</string>
+    <string name="erreur_cle_invalide">La clé ne marche pas. Demande à un adulte de vérifier les réglages.</string>
+    <string name="erreur_lecture">La lecture n\'a pas marché.</string>
+
+    <!-- Choix du mot dans une expression -->
+    <string name="choisir_mot">Appuie sur le mot que tu veux comprendre.</string>
+    <string name="choix_ensemble">tout ensemble</string>
+
+    <!-- Étapes affichées pendant l'attente -->
+    <string name="etape_recherche">Je cherche « %1$s » sur jw.org…</string>
+    <string name="etape_source_trouvee">J\'ai trouvé un texte dans %1$s…</string>
+    <string name="etape_source_generique">J\'ai trouvé un texte sur jw.org…</string>
+    <string name="etape_simplification">Je te l\'explique avec des mots simples…</string>
+    <string name="etape_verification">Je regarde quel genre de mot c\'est…</string>
+
+    <!-- Correction du mot (le navigateur renvoie parfois la sélection précédente) -->
+    <string name="astuce_autre_mot">Ce n\'est pas le bon mot ? Appuie ici pour l\'écrire.</string>
+    <string name="autre_mot_titre">Quel mot veux-tu comprendre ?</string>
+    <string name="autre_mot_chercher">Explique-moi</string>
+
+    <!-- Voix de lecture -->
+    <string name="voix_titre">Voix française absente</string>
+    <string name="voix_message">Aucune voix française n\'est installée sur ce téléphone, donc la lecture à voix haute ne peut pas fonctionner. Veux-tu ouvrir les réglages pour installer les données vocales ?</string>
+    <string name="voix_installer">Installer</string>
+    <string name="voix_indisponible">Impossible d\'ouvrir les réglages de synthèse vocale sur ce téléphone.</string>
+
+    <!-- Accueil -->
+    <string name="accueil_invite">Écris un mot ou une phrase</string>
+    <string name="accueil_bouton">Explique-moi</string>
+    <string name="accueil_recents">Mes derniers mots</string>
+    <string name="accueil_recents_aide">Glisse un mot sur le côté pour le supprimer.</string>
+    <string name="mot_supprime">« %1$s » supprimé</string>
+    <string name="mot_annuler">Annuler</string>
+    <!-- Reprend la logique d'ExplainMe : donner la phrase entière, pas juste le mot,
+         parce qu'un mot peut avoir plusieurs sens (voir aussi « choisir_mot »). -->
+    <string name="accueil_astuce">Astuce : si tu peux, donne toute la phrase, pas juste le mot tout seul. Un mot peut avoir plusieurs sens, et c\'est la phrase qui montre lequel tu cherches.\n\nSur internet, sélectionne la phrase, puis choisis « Explique-moi ».</string>
+    <string name="accueil_reglages">Réglages</string>
+    <string name="accueil_reviser">Réviser mes mots</string>
+    <string name="accueil_reviser_bloque">Apprends au moins %1$d mots pour commencer à réviser (%2$d sur %1$d).</string>
+
+    <!-- Réviser mes mots -->
+    <string name="quiz_titre">Réviser mes mots</string>
+    <string name="quiz_question">Que veut dire « %1$s » ?</string>
+    <string name="quiz_bravo">Bravo !</string>
+    <string name="quiz_rate">Pas tout à fait — la bonne réponse est en couleur.</string>
+    <string name="quiz_suivant">Suivant</string>
+    <string name="quiz_terminer">Terminer</string>
+    <string name="quiz_serie">Série : %1$d</string>
+    <string name="quiz_pas_assez">Apprends au moins 3 mots pour commencer à réviser.</string>
+    <string name="quiz_deja_a_jour">Tu es à jour, aucun mot n\'est encore à revoir. On en révise quelques-uns quand même !</string>
+    <string name="fin_parfait">Sans faute !</string>
+    <string name="fin_tres_bien">Très bien !</string>
+    <string name="fin_bien">Bien joué !</string>
+    <string name="fin_encore">Continue, tu progresses !</string>
+    <string name="fin_score">%1$d bonnes réponses sur %2$d</string>
+    <string name="fin_serie">Série en cours : %1$d</string>
+    <string name="fin_record">Ton record : %1$d</string>
+    <string name="fin_record_battu">Nouveau record !</string>
+
+    <!-- Réglages (adulte) -->
+    <string name="reglages_titre">Réglages (adulte)</string>
+    <string name="reglages_cle_api">Clé API Google Gemini</string>
+    <string name="reglages_cle_api_aide">Créée gratuitement sur aistudio.google.com. Attention : sur l\'offre gratuite, Google se réserve le droit d\'utiliser le contenu envoyé pour améliorer ses produits.</string>
+    <string name="reglages_modele">Modèle</string>
+    <string name="reglages_modele_flash">Gemini 3.8 Flash (recommandé)</string>
+    <string name="reglages_modele_lite">Gemini 3.5 Flash-Lite (plus rapide)</string>
+    <string name="sheet_lecture_auto">Lire à voix haute automatiquement</string>
+    <string name="reglages_lecture_auto">Lire l\'explication à voix haute automatiquement</string>
+    <string name="reglages_enregistrer">Enregistrer</string>
+    <string name="reglages_enregistre">Réglages enregistrés</string>
+    <string name="reglages_vider_cache">Vider l\'historique et le cache</string>
+    <string name="reglages_cache_vide">Historique vidé</string>
+    <string name="reglages_compteur">Mots demandés ce mois-ci : %1$d</string>
+    <string name="reglages_historique">Historique</string>
+    <string name="reglages_changer_pin">Changer le code PIN</string>
+
+    <!-- PIN -->
+    <string name="pin_creer_titre">Créer un code PIN (adulte)</string>
+    <string name="pin_creer_message">Choisis un code à 4 chiffres pour protéger les réglages.</string>
+    <string name="pin_saisir_titre">Code PIN</string>
+    <string name="pin_saisir_message">Réservé à l\'adulte responsable.</string>
+    <string name="pin_ok">Valider</string>
+    <string name="pin_annuler">Annuler</string>
+    <string name="pin_faux">Code incorrect</string>
+    <string name="pin_invalide">Le code doit avoir 4 chiffres</string>
+
+    <string name="version">version %1$s (%2$d)</string>
+
+    <!-- Diagnostic (build debug seulement, jamais vu par l'enfant en version finale) -->
+    <string name="plantage_titre">Dernier plantage</string>
+    <string name="plantage_copier">Copier</string>
+    <string name="plantage_effacer">Effacer</string>
+    <string name="plantage_copie">Trace copiée</string>
+
+    <!-- Historique -->
+    <string name="mode_jworg">jw.org</string>
+    <string name="mode_courant">mot courant</string>
+    <string name="mode_temoin">demander à un Témoin</string>
+
+    <!-- Prompts envoyés au modèle (en français, jamais affichés à l'enfant) -->
+    <string name="prompt_systeme">Tu aides Kervin, un enfant de 8 ans qui lit la Bible et les publications de JW Library en français. Tu lui expliques des mots.\n\nRègles de style, toujours :\n- Réponds en français, tutoie l\'enfant.\n- 2 ou 3 phrases très courtes, avec des mots qu\'un enfant de 8 ans connaît.\n- Termine par une petite phrase d\'exemple qui utilise le mot.\n- Pas de titre, pas de liste, pas de mise en forme.\n\nRègle absolue sur le vocabulaire théocratique (tout mot lié à la Bible, à Dieu, à Jéhovah, à Jésus, à la foi, à la religion, aux Témoins de Jéhovah, à leur organisation ou à la prophétie) :\n- Tu ne l\'expliques JAMAIS avec tes propres connaissances.\n- Tu l\'expliques UNIQUEMENT quand on te donne un texte de jw.org, et tu reformules seulement ce texte, sans ajouter aucune idée, aucun verset, aucune interprétation qui n\'y figure pas.\n- Si on te donne un texte de jw.org et que tu ne peux pas le simplifier sans rien ajouter, réponds exactement : « Demande à un Témoin de t\'expliquer avec le texte de jw.org. »</string>
+    <string name="prompt_mode_a">Mot ou phrase à expliquer : « %1$s »\n\nVoici le texte de jw.org (source : %2$s) :\n« %3$s »\n\nReformule UNIQUEMENT ce texte pour l\'enfant, en suivant les règles.</string>
+    <string name="prompt_mode_b">Mot ou phrase à expliquer : « %1$s »\n\nAucun texte de jw.org n\'est disponible. Décide d\'abord si ce mot est théocratique (lié à la Bible, à Dieu, à Jéhovah, à Jésus, à la foi, à la religion ou aux Témoins de Jéhovah).\n\nSi c\'est un mot théocratique, réponds exactement ce seul mot, sans rien ajouter :\nTHEOCRATIQUE\n\nSi c\'est un mot courant de la langue française, réponds exactement ainsi :\nCOURANT\npuis, à la ligne suivante, ton explication pour l\'enfant en suivant les règles de style.\n\nAucun autre format n\'est accepté.</string>
+    <!-- Texte du jour -->
+    <string name="accueil_texte_du_jour">Texte du jour</string>
+    <string name="texte_du_jour_retour">← Retour</string>
+    <string name="texte_du_jour_ecouter">🔊 Écouter le texte</string>
+    <string name="texte_du_jour_arreter">⏹ Arrêter</string>
+    <string name="texte_du_jour_chargement">Je cherche le texte du jour…</string>
+    <string name="texte_du_jour_erreur">Je n\'arrive pas à ouvrir le texte du jour. Vérifie Internet.</string>
+    <string name="texte_du_jour_astuce">Touche un mot pour savoir ce qu\'il veut dire. Les mots en couleur sont les plus difficiles.</string>
+    <string name="texte_du_jour_prepare">Je prépare les mots difficiles… %1$d sur %2$d\nTu peux déjà toucher un mot.</string>
+    <string name="texte_du_jour_source">Source : %1$s</string>
+
+    <string name="prompt_systeme_choix">Tu aides à préparer la lecture d\'un enfant de 8 ans. Tu ne fais que repérer des mots dans un texte, tu n\'expliques rien.</string>
+    <string name="prompt_mots_difficiles">Voici un texte du jour :\n« %1$s »\n\nChoisis entre 8 et 12 mots de ce texte qu\'un enfant de 8 ans risque de ne pas comprendre (mots rares, abstraits ou religieux).\nRègles : un seul mot par ligne, recopié exactement comme dans le texte, sans lettre majuscule inutile, sans numéro, sans explication. Ne choisis ni nom de personne ni nom de lieu.</string>
+</resources>
