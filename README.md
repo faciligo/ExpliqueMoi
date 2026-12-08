@@ -6,7 +6,7 @@
 
 Explique-moi est une appli Android pour mieux comprendre les mots difficiles d'un texte. Elle cherche la définition sur wol.jw.org, puis la reformule simplement avec Gemini. Elle propose aussi le **texte du jour**, où chaque mot peut être touché pour obtenir son explication, et un module de **révision** des mots appris.
 
-<!-- Capture d'écran à ajouter -->
+<img src="store/capture-accueil.jpg" width="300" alt="Écran d'accueil d'Explique-moi">
 
 ## Fonctionnalités
 
